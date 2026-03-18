@@ -1,0 +1,430 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header styles */
+header {
+    padding: 1rem;
+}
+
+/* Navigation styles */
+.navbar {
+    background-color: #080707;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 1.2rem 2.5rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #007bff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f5f6f9;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+    background-color: rgba(0, 123, 255, 0.1);
+}
+
+/* Adjust main content to account for fixed navbar */
+main {
+    padding-top: 40px;  /* Reduced from 80px */
+}
+
+section {
+    background-color: hsl(340, 14%, 96%);
+    padding: 2rem 2rem 2rem;  /* Reduced top padding */
+    min-height: 70vh;
+    scroll-margin-top: 50px;  /* Reduced from 80px */
+}
+
+.home-content {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    padding-top: 1rem;  /* Added small padding */
+}
+
+.home-profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid black;
+    margin-top: 0;  /* Removed top margin */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.social-links {
+    display: flex;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.social-links img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.social-links img:hover {
+    transform: scale(1.2);
+}
+
+.specialty-box {
+    background: linear-gradient(45deg, #007bff, #00ff88);
+    padding: 1.5rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+    margin-bottom: 0.5rem;
+}
+
+.specialty-box h2 {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    
+}
+
+.intro-text {
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+.intro-text h3 {
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.intro-text h1 {
+    font-size: 2rem;  /* Reduced from 2.5rem */
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(45deg, #292d31, #1e2427);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+section#about{
+    background-color: hsl(120, 5%, 96%);
+    padding: 2rem 2rem 2rem;  /* Reduced top padding */
+    min-height: 40vh;
+    scroll-margin-top: 50px;  /* Reduced from 80px */
+}
+#aboutme{
+    font-weight: bold;
+    font-style: oblique;
+    font-size: larger;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.about-content {
+    
+    margin: 0 auto;
+    color: hsl(210, 14%, 97%);
+    margin-top: 10px;
+    padding: 20px 40px;
+    font-weight: bold;
+    font-size: large;
+    font-style: oblique;
+    font-display: flex;
+    background: rgba(15, 13, 13, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+
+
+.about-description p {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #0f0e0e;
+    background: white;
+}
+
+.about-content p:hover {
+    color: #0b0b0b;
+    background-color: rgb(252, 250, 250)
+}
+
+.section-title {
+    font-size: 3rem;
+    color: #fdf8f8;
+    margin-left: 50px;
+    text-align: center;
+    display: inline-block;
+}
+section#education-details{
+   
+}
+#education{
+    font-weight: bold;
+    font-style: oblique;
+    font-size: larger;
+    text-transform: uppercase;
+    line-height: 2;
+    text-align: center;
+    
+}
+.table{
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #f5f6f9;
+    background-color: #786e6e;
+    border-color: #c6b1c1;
+    height: 300px;
+    width: 800px;
+    column-rule-style: double;  
+}
+#skills{
+    font-weight: bold;
+    font-style: oblique;
+    font-size: larger;
+    text-transform: uppercase;
+    text-align: center;
+   
+}
+section p{
+    margin-top: 10px;
+    text-align: center;
+}
+.languages{
+    height: 200px;
+    width: 600px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-left:20px ;
+    background-color: #00ff88; 
+}
+.lang-list{
+    margin-left: 40px;
+    margin-top: 20px;
+    display: inline-flex;
+    gap: 40px;
+    cursor: pointer;
+    color: #007bff;
+}
+
+.languages p{
+    height: 40px;
+    width: 100px;
+    padding: 5px 2px;
+    border: #080707;
+    border-radius: 5px;
+    color: #96b0d2;
+    background-color:rgb(188, 31, 31)
+}
+.languages p:hover{
+    
+    color: #c4098c;
+    background-color:rgb(141, 178, 211)
+}
+.web{
+    height: 200px;
+    width: 600px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-left: 20px;
+    cursor: pointer;
+    background-color: #786e6e;
+}
+.web p{
+    height: 40px;
+    width: 100px;
+    padding-top: 5px;
+    border: #080707;
+    border-radius: 5px;
+    color: #96b0d2;
+    background-color:rgb(188, 31, 31)
+}
+.web-list{
+    margin-left: 40px;
+    margin-top: 20px;
+    display: inline-flex;
+    gap: 40px;
+    cursor: pointer;
+    color: #007bff;
+}
+.web p:hover{
+    
+    color: #c4098c;
+    background-color:rgb(141, 178, 211)
+}
+.framworks{
+    height: 200px;
+    width: 600px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-left: 20px;
+    cursor: pointer;
+     background-color: #786e6e;
+}
+.frame-list{
+    width: 500px;
+    margin-left: 50px;
+    margin-top: 20px;
+    display: inline-flex;
+    gap: 50px;
+    cursor: pointer;
+    color: #007bff;
+}
+.framworks p {
+    height: 40px;
+    width: 150px;
+    padding-top: 5px;
+    border: #080707;
+    border-radius: 5px;
+    color: #96b0d2;
+    background-color:rgb(188, 31, 31)
+}
+.framworks p:hover {
+   color: #c4098c;
+    background-color:rgb(141, 178, 211)
+}
+.tools{
+    height: 200px;
+    width: 600px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-left: 20px;
+    cursor: pointer;
+    background-color: #786e6e;
+}
+.tool-list{
+    margin-left: 40px;
+    margin-top: 20px;
+    display: inline-flex;
+    gap: 40px;
+    cursor: pointer;
+    color: #007bff;
+}
+.tools p {
+     height: 40px;
+    width: 100px;
+    padding-top: 5px;
+    border: #080707;
+    border-radius: 5px;
+    color: #96b0d2;
+    background-color:rgb(188, 31, 31)
+}
+.tools p:hover{
+    
+    color: #c4098c;
+    background-color:rgb(141, 178, 211)
+}
+.tech-skills{
+    margin-left: 50px;
+     display: inline-flex;
+     gap: 100px;
+}
+.tech-tools{
+    margin-left: 50px;
+     display: inline-flex;
+     gap: 100px;
+}
+#project{
+    font-weight: bold;
+    font-style: oblique;
+    font-size: larger;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+#connect{
+    font-weight: bold;
+    font-style: oblique;
+    font-size: larger;
+    text-transform: uppercase;
+    text-align: center;
+}
+.project-certification{
+    
+    margin-top: 30px;
+    gap: 60px;
+}
+.project-info{
+     height: 90vh;
+     width: 100%;
+     background-color: #cbefe7;
+     border-radius:2px;
+     border-color: #5d5858;
+}
+.certification-info{
+     height: 90vh;
+     width: 100%px;
+     background-color: #eefab5;
+}
+#Certifications{
+    margin-left:45%;
+    margin-top: 10px;
+}
+#project1{
+    margin-left:45%;
+    margin-top: 10px;
+}
+.project1{
+    height: 38vh;
+    width: 80%;
+    background-color: #007bff;
+   
+}
+.project2{
+    height: 40vh;
+    width: 90%;
+    background-color: #007bff;
+    margin-left: 50px;
+    margin-top: 10px;
+    padding-left: 30px;
+    padding-top:10px;
+    display: flex;
+    gap: 5px;
+}
+iframe {
+        margin-right: 25px;
+       
+        width: 50%;
+        height: 250px;
+        border: 2px solid #140f0f; 
+    }
